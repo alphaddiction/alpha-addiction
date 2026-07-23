@@ -8,6 +8,7 @@ Este directorio agrupa los distintos puntos de entrada y componentes visuales de
 *   **`admin/`**: Contiene los componentes y vistas lógicas exclusivas del panel de administración del negocio.
     *   `components/`: Componentes compartidos de administración.
         *   `alpha-chat-drawer.tsx`: Interfaz del chatdrawer flotante y atajos rápidos del asistente inteligente para el administrador.
+*   **`desktop/`**: Aplicación oficial de escritorio para Windows basada en Electron, con soporte para tray, atajos globales y modo desarrollador de telemetría de IA.
 *   **`mobile/`**: Placeholder y notas técnicas de integración para la futura aplicación nativa (iOS/Android).
 
 ## Flujo de Integración en el Monorepo Lógico
