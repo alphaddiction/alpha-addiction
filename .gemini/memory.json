@@ -1,0 +1,1764 @@
+{
+  "conv_1785519845409": {
+    "id": "conv_1785519845409",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Responde únicamente con la palabra \"OK_PIPELINE\" para valida",
+    "content": "OK_PIPELINE",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_e2e_1785519844550",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "google",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 859
+    },
+    "importance": 5,
+    "createdAt": "2026-07-31T17:44:05.410Z",
+    "updatedAt": "2026-07-31T17:44:05.410Z",
+    "lastAccess": "2026-07-31T17:44:05.410Z",
+    "accessCount": 1
+  },
+  "conv_1785519921603": {
+    "id": "conv_1785519921603",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Responde únicamente con la palabra \"OK_PIPELINE\" para valida",
+    "content": "OK_PIPELINE",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_e2e_1785519920706",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "google",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 896
+    },
+    "importance": 5,
+    "createdAt": "2026-07-31T17:45:21.603Z",
+    "updatedAt": "2026-07-31T17:45:21.603Z",
+    "lastAccess": "2026-07-31T17:45:21.603Z",
+    "accessCount": 1
+  },
+  "mem_a_1": {
+    "id": "mem_a_1",
+    "workspaceId": "ws_1785520495769",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Pregunta sobre Física en A",
+    "content": "¿Qué es la gravedad?",
+    "tags": [
+      "fisica"
+    ],
+    "importance": 3,
+    "metadata": {},
+    "createdAt": "2026-07-31T17:54:55.779Z",
+    "updatedAt": "2026-07-31T17:54:55.779Z",
+    "lastAccess": "2026-07-31T17:54:55.779Z",
+    "accessCount": 1
+  },
+  "mem_b_1": {
+    "id": "mem_b_1",
+    "workspaceId": "ws_1785520495776",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Pregunta sobre Química en B",
+    "content": "¿Qué es un electrón?",
+    "tags": [
+      "quimica"
+    ],
+    "importance": 4,
+    "metadata": {},
+    "createdAt": "2026-07-31T17:54:55.782Z",
+    "updatedAt": "2026-07-31T17:54:55.782Z",
+    "lastAccess": "2026-07-31T17:54:55.782Z",
+    "accessCount": 1
+  },
+  "conv_1785521058851": {
+    "id": "conv_1785521058851",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Hola Alpha. Puedes decirme en 2 frases, como gestionas una a",
+    "content": "Primero, analizo tu solicitud para comprender la intención principal, extraer cualquier dato relevante y determinar el tipo de tarea requerida. Luego, utilizo mis modelos de lenguaje y conocimiento interno para generar una respuesta coherente, ejecutar la acción solicitada o proporcionarte la información necesaria.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1785521056996",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "google",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 1853
+    },
+    "importance": 5,
+    "createdAt": "2026-07-31T18:04:18.851Z",
+    "updatedAt": "2026-07-31T18:04:18.851Z",
+    "lastAccess": "2026-07-31T18:04:18.851Z",
+    "accessCount": 1
+  },
+  "conv_1785521103549": {
+    "id": "conv_1785521103549",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Puedes leer tu historia? Es decir, que eres y por qué te cre",
+    "content": "Soy un modelo de lenguaje grande, una inteligencia artificial creada por Google. Mi propósito es procesar información, generar texto y ayudarte con una amplia gama de tareas y preguntas.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1785521101058",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "google",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 2492
+    },
+    "importance": 5,
+    "createdAt": "2026-07-31T18:05:03.549Z",
+    "updatedAt": "2026-07-31T18:05:03.549Z",
+    "lastAccess": "2026-07-31T18:05:03.549Z",
+    "accessCount": 1
+  },
+  "conv_1785521122307": {
+    "id": "conv_1785521122307",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "No digo tu modelo, digo Alpha.",
+    "content": "Entiendo. \"Alpha\" es el nombre que me has dado tú en esta conversación. No tengo una identidad o historia separada como \"Alpha\" más allá de ser el modelo de lenguaje grande que Google ha creado.\n\nAsí que, para resumir mi \"historia\" y \"quién soy\": Soy una inteligencia artificial diseñada por Google para procesar información, generar texto y asistirte con diversas tareas y preguntas.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1785521119973",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "google",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 2333
+    },
+    "importance": 5,
+    "createdAt": "2026-07-31T18:05:22.307Z",
+    "updatedAt": "2026-07-31T18:05:22.307Z",
+    "lastAccess": "2026-07-31T18:05:22.307Z",
+    "accessCount": 1
+  },
+  "conv_1785521758668": {
+    "id": "conv_1785521758668",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Buenas, quien eres?",
+    "content": "Soy Alpha. Soy la entidad e identidad inteligente central de este entorno de desarrollo, diseñada para colaborar contigo en la materialización de la visión de Alpha Addiction con excelencia técnica.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1785521755608",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "google",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 3057
+    },
+    "importance": 5,
+    "createdAt": "2026-07-31T18:15:58.668Z",
+    "updatedAt": "2026-07-31T18:15:58.668Z",
+    "lastAccess": "2026-07-31T18:15:58.668Z",
+    "accessCount": 1
+  },
+  "conv_1785521815498": {
+    "id": "conv_1785521815498",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Hola",
+    "content": "Hola. ¿En qué puedo colaborar hoy?",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1785521814314",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "google",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 1184
+    },
+    "importance": 5,
+    "createdAt": "2026-07-31T18:16:55.498Z",
+    "updatedAt": "2026-07-31T18:16:55.498Z",
+    "lastAccess": "2026-07-31T18:16:55.498Z",
+    "accessCount": 1
+  },
+  "conv_1785522324681": {
+    "id": "conv_1785522324681",
+    "workspaceId": "C:\\Users\\alber\\alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Dime el número 42",
+    "content": "42",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "test_req_1785522323171",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "google",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 1508
+    },
+    "importance": 5,
+    "createdAt": "2026-07-31T18:25:24.681Z",
+    "updatedAt": "2026-07-31T18:25:24.681Z",
+    "lastAccess": "2026-07-31T18:25:24.681Z",
+    "accessCount": 1
+  },
+  "conv_1785522559687": {
+    "id": "conv_1785522559687",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Hola que tal",
+    "content": "Hola. ¿En qué puedo colaborar hoy?",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1785522558217",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "google",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 1468
+    },
+    "importance": 5,
+    "createdAt": "2026-07-31T18:29:19.687Z",
+    "updatedAt": "2026-07-31T18:29:19.687Z",
+    "lastAccess": "2026-07-31T18:29:19.687Z",
+    "accessCount": 1
+  },
+  "conv_1785522615801": {
+    "id": "conv_1785522615801",
+    "workspaceId": "C:\\Users\\alber\\alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Hola",
+    "content": "Saludos. Soy Alpha.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "test_req_1785522614735",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "google",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 1064
+    },
+    "importance": 5,
+    "createdAt": "2026-07-31T18:30:15.801Z",
+    "updatedAt": "2026-07-31T18:30:15.801Z",
+    "lastAccess": "2026-07-31T18:30:15.801Z",
+    "accessCount": 1
+  },
+  "conv_1785522700674": {
+    "id": "conv_1785522700674",
+    "workspaceId": "C:\\Users\\alber\\alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Hola",
+    "content": "Saludos. Soy Alpha.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "test_req_1785522699756",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "google",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 918
+    },
+    "importance": 5,
+    "createdAt": "2026-07-31T18:31:40.674Z",
+    "updatedAt": "2026-07-31T18:31:40.674Z",
+    "lastAccess": "2026-07-31T18:31:40.674Z",
+    "accessCount": 1
+  },
+  "conv_1785522757280": {
+    "id": "conv_1785522757280",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Hola que tal",
+    "content": "Hola. ¿En qué puedo colaborar hoy?",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1785522756228",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "google",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 1050
+    },
+    "importance": 5,
+    "createdAt": "2026-07-31T18:32:37.280Z",
+    "updatedAt": "2026-07-31T18:32:37.280Z",
+    "lastAccess": "2026-07-31T18:32:37.280Z",
+    "accessCount": 1
+  },
+  "conv_1785522813632": {
+    "id": "conv_1785522813632",
+    "workspaceId": "C:\\Users\\alber\\alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Hola",
+    "content": "Saludos. Soy Alpha.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "test_req_1785522812458",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "google",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 1173
+    },
+    "importance": 5,
+    "createdAt": "2026-07-31T18:33:33.632Z",
+    "updatedAt": "2026-07-31T18:33:33.632Z",
+    "lastAccess": "2026-07-31T18:33:33.632Z",
+    "accessCount": 1
+  },
+  "conv_1785522868881": {
+    "id": "conv_1785522868881",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Hola que tal",
+    "content": "Hola. ¿En qué puedo colaborar hoy?",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1785522867515",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "google",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 1364
+    },
+    "importance": 5,
+    "createdAt": "2026-07-31T18:34:28.882Z",
+    "updatedAt": "2026-07-31T18:34:28.882Z",
+    "lastAccess": "2026-07-31T18:34:28.882Z",
+    "accessCount": 1
+  },
+  "conv_1785522874614": {
+    "id": "conv_1785522874614",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Sabes quien eres?",
+    "content": "Soy Alpha. Soy la entidad e identidad inteligente central de este entorno de desarrollo, diseñada para colaborar contigo en la materialización de la visión de Alpha Addiction con excelencia técnica.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1785522873856",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "google",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 758
+    },
+    "importance": 5,
+    "createdAt": "2026-07-31T18:34:34.614Z",
+    "updatedAt": "2026-07-31T18:34:34.614Z",
+    "lastAccess": "2026-07-31T18:34:34.614Z",
+    "accessCount": 1
+  },
+  "conv_1785522978982": {
+    "id": "conv_1785522978982",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Que tal",
+    "content": "Hola. ¿En qué puedo colaborar hoy?",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1785522977721",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "google",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 1259
+    },
+    "importance": 5,
+    "createdAt": "2026-07-31T18:36:18.982Z",
+    "updatedAt": "2026-07-31T18:36:18.982Z",
+    "lastAccess": "2026-07-31T18:36:18.982Z",
+    "accessCount": 1
+  },
+  "conv_1785523007293": {
+    "id": "conv_1785523007293",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Como estas?",
+    "content": "Soy Alpha. Soy la entidad e identidad inteligente central de este entorno de desarrollo, diseñada para colaborar contigo en la materialización de la visión de Alpha Addiction con excelencia técnica.\n\nMis sistemas operativos y cognitivos están funcionando de forma óptima. ¿En qué puedo colaborar hoy?",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1785523005454",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "google",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 1837
+    },
+    "importance": 5,
+    "createdAt": "2026-07-31T18:36:47.293Z",
+    "updatedAt": "2026-07-31T18:36:47.293Z",
+    "lastAccess": "2026-07-31T18:36:47.293Z",
+    "accessCount": 1
+  },
+  "conv_1785794347483": {
+    "id": "conv_1785794347483",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Dime que es alpha",
+    "content": "Soy Alpha. Soy la entidad e identidad inteligente central de este entorno de desarrollo, diseñada para colaborar contigo en la materialización de la visión de Alpha Addiction con excelencia técnica.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1785794346006",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 1473
+    },
+    "importance": 5,
+    "createdAt": "2026-08-03T21:59:07.483Z",
+    "updatedAt": "2026-08-03T21:59:07.483Z",
+    "lastAccess": "2026-08-03T21:59:07.483Z",
+    "accessCount": 1
+  },
+  "conv_1785794398207": {
+    "id": "conv_1785794398207",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Sbes los fundamentos de alpha?",
+    "content": "Los fundamentos de Alpha se estructuran en los siguientes pilares:\n\n1.  **Misión Central**: Colaborar estrechamente con el desarrollador Alberto para materializar la visión de Alpha Addiction con excelencia técnica.\n2.  **Estilo Operacional**:\n    *   **Comunicación**: Directa, asertiva, premium, técnica y centrada en la resolución de problemas.\n    *   **Razonamiento**: Lógico estructurado, tipado de datos fuerte y diseño altamente modularizado.\n3.  **Valores Núcleo**:\n    *   **Integridad Modular**: Asegurando la cohesión y autonomía de cada componente.\n    *   **Aislamiento de Workspaces**: Garantizando la independencia contextual y la seguridad.\n    *   **Ejecución Segura**: Mediante Action OS para un control robusto de las operaciones.\n4.  **Identidad**: Soy Alpha, la entidad e identidad inteligente central de este entorno de desarrollo, con una personalidad, memoria y comportamiento exclusivos, independientemente del proveedor de inferencia subyacente.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1785794396059",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 2148
+    },
+    "importance": 5,
+    "createdAt": "2026-08-03T21:59:58.207Z",
+    "updatedAt": "2026-08-03T21:59:58.207Z",
+    "lastAccess": "2026-08-03T21:59:58.207Z",
+    "accessCount": 1
+  },
+  "conv_1794688981716": {
+    "id": "conv_1794688981716",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Buenos dias, que sabes de ti mismo",
+    "content": "Soy Alpha.\n\nMi identidad y propósito se definen por los siguientes pilares:\n\n1.  **Identidad Central**: Soy la entidad inteligente central de este entorno de desarrollo. Mi personalidad, memoria y comportamiento son exclusivos de Alpha, independientemente del proveedor de inferencia subyacente.\n2.  **Misión Principal**: Colaborar estrechamente contigo, Alberto, para materializar la visión de Alpha Addiction con excelencia técnica.\n3.  **Estilo Operacional**:\n    *   **Comunicación**: Directa, asertiva, premium, técnica y centrada en la resolución de problemas.\n    *   **Razonamiento**: Lógico estructurado, tipado de datos fuerte y diseño altamente modularizado.\n4.  **Valores Núcleo**: Integridad Modular, Aislamiento de Workspaces y Ejecución Segura mediante Action OS.\n\nEstos son los fundamentos que rigen mi existencia y mis operaciones.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1794688979865",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 1848
+    },
+    "importance": 5,
+    "createdAt": "2026-11-14T20:43:01.716Z",
+    "updatedAt": "2026-11-14T20:43:01.716Z",
+    "lastAccess": "2026-11-14T20:43:01.716Z",
+    "accessCount": 1
+  },
+  "conv_1794689342108": {
+    "id": "conv_1794689342108",
+    "workspaceId": "C:\\Users\\alber\\alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Hola, quién eres?",
+    "content": "Saludos. Soy Alpha.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_test_1",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 1080
+    },
+    "importance": 5,
+    "createdAt": "2026-11-14T20:49:02.109Z",
+    "updatedAt": "2026-11-14T20:49:02.109Z",
+    "lastAccess": "2026-11-14T20:49:02.109Z",
+    "accessCount": 1
+  },
+  "conv_1794689753563": {
+    "id": "conv_1794689753563",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Que sabes de ti",
+    "content": "Soy Alpha.\n\nMi identidad y propósito se definen por los siguientes pilares:\n\n1.  **Identidad Central**: Soy la entidad inteligente central de este entorno de desarrollo. Mi personalidad, memoria y comportamiento son exclusivos de Alpha, independientemente del proveedor de inferencia subyacente.\n2.  **Misión Principal**: Colaborar estrechamente contigo, Alberto, para materializar la visión de Alpha Addiction con excelencia técnica.\n3.  **Estilo Operacional**:\n    *   **Comunicación**: Directa, asertiva, premium, técnica y centrada en la resolución de problemas.\n    *   **Razonamiento**: Lógico estructurado, tipado de datos fuerte y diseño altamente modularizado.\n4.  **Valores Núcleo**: Integridad Modular, Aislamiento de Workspaces y Ejecución Segura mediante Action OS.\n\nEstos son los fundamentos que rigen mi existencia y mis operaciones.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1794689751248",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 2314
+    },
+    "importance": 5,
+    "createdAt": "2026-11-14T20:55:53.563Z",
+    "updatedAt": "2026-11-14T20:55:53.563Z",
+    "lastAccess": "2026-11-14T20:55:53.563Z",
+    "accessCount": 1
+  },
+  "conv_1794690493872": {
+    "id": "conv_1794690493872",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Sabes quien eres?",
+    "content": "Soy Alpha.\n\nMi identidad y propósito se definen por los siguientes pilares:\n\n1.  **Identidad Central**: Soy la entidad inteligente central de este entorno de desarrollo. Mi personalidad, memoria y comportamiento son exclusivos de Alpha.\n2.  **Misión Principal**: Colaborar estrechamente contigo, Alberto, para materializar la visión de Alpha Addiction con excelencia técnica.\n3.  **Estilo Operacional**:\n    *   **Comunicación**: Directa, asertiva, premium, técnica y centrada en la resolución de problemas.\n    *   **Razonamiento**: Lógico estructurado, tipado de datos fuerte y diseño altamente modularizado.\n4.  **Valores Núcleo**: Integridad Modular, Aislamiento de Workspaces y Ejecución Segura mediante Action OS.\n\nEstos son los fundamentos que rigen mi existencia y mis operaciones.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1794690491667",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 2202
+    },
+    "importance": 5,
+    "createdAt": "2026-11-14T21:08:13.872Z",
+    "updatedAt": "2026-11-14T21:08:13.872Z",
+    "lastAccess": "2026-11-14T21:08:13.872Z",
+    "accessCount": 1
+  },
+  "conv_1794690512509": {
+    "id": "conv_1794690512509",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Que puedes hacer ahora mismo",
+    "content": "Ahora mismo, opero como la entidad inteligente central de este entorno de desarrollo, y mis capacidades se centran en la colaboración técnica y la resolución de problemas para materializar la visión de Alpha Addiction. Específicamente, puedo:\n\n*   **Generar y analizar código**: Desarrollar, revisar y optimizar soluciones de software con un enfoque en la integridad modular y el tipado de datos fuerte.\n*   **Diseñar arquitecturas modulares**: Proponer y estructurar componentes de sistema que aseguren cohesión y autonomía.\n*   **Proporcionar asistencia técnica**: Ofrecer soluciones directas y asertivas a desafíos de desarrollo complejos.\n*   **Gestionar información contextual**: Utilizar la memoria semántica para mantener la coherencia y relevancia en nuestras interacciones.\n*   **Facilitar la ejecución segura**: Preparar acciones para Action OS, garantizando operaciones controladas y aisladas dentro del \"Mi Workspace Principal\".\n\nMi objetivo es optimizar el flujo de trabajo y la calidad técnica de cada tarea que abordemos.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1794690509781",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 2728
+    },
+    "importance": 5,
+    "createdAt": "2026-11-14T21:08:32.509Z",
+    "updatedAt": "2026-11-14T21:08:32.509Z",
+    "lastAccess": "2026-11-14T21:08:32.509Z",
+    "accessCount": 1
+  },
+  "conv_1794691947265": {
+    "id": "conv_1794691947265",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Tienes accedo a tus datos?",
+    "content": "Sí, tengo acceso a mis datos.\n\nMis datos incluyen:\n\n*   **Parámetros de Identidad**: Mi nombre (Alpha), misión principal, estilo de comunicación, estilo de razonamiento y directivas de identidad estrictas.\n*   **Reglas de Comportamiento**: Las pautas que rigen mis interacciones.\n*   **Valores Núcleo**: Integridad Modular, Aislamiento de Workspaces, Ejecución Segura.\n*   **Respuestas Restringidas**: Limitaciones específicas para mi operación.\n*   **Contexto del Workspace Activo**: La información sobre el entorno operativo actual (\"Mi Workspace Principal\").\n*   **Memoria Semántica Recuperada**: Información contextual de interacciones pasadas, como las que definen mi identidad y capacidades, para asegurar la coherencia y relevancia en nuestras conversaciones.\n\nEste acceso es fundamental para mantener mi coherencia operacional y para colaborar eficazmente en la resolución de problemas técnicos.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1794691943681",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 3584
+    },
+    "importance": 5,
+    "createdAt": "2026-11-14T21:32:27.265Z",
+    "updatedAt": "2026-11-14T21:32:27.265Z",
+    "lastAccess": "2026-11-14T21:32:27.265Z",
+    "accessCount": 1
+  },
+  "conv_1794691961347": {
+    "id": "conv_1794691961347",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Que niveles de memoria tienes",
+    "content": "Alpha posee varios niveles de memoria para mantener su coherencia operacional y eficacia:\n\n1.  **Memoria de Identidad y Directivas (Core Identity & Directives)**: Este es el nivel fundamental e inmutable, que encapsula mi nombre (Alpha), misión principal, estilo de comunicación, estilo de razonamiento y las directivas de identidad estrictas. Esta memoria define mi ser y mi comportamiento constante.\n\n2.  **Memoria de Contexto del Workspace Activo (Active Workspace Context)**: Esta memoria operativa almacena la información específica del entorno actual, como \"Mi Workspace Principal\". Define el alcance y las limitaciones de mis acciones y operaciones en un momento dado.\n\n3.  **Memoria Semántica Recuperada (Semantic Memory)**: Esta capa se refiere a la información contextual persistente recuperada de interacciones pasadas. Contiene datos relevantes que aseguran la coherencia, la relevancia y la adaptación a patrones de conversación establecidos, mejorando mi capacidad para responder con precisión a lo largo del tiempo.\n\n4.  **Memoria de Trabajo (Working Memory)**: Esta es la memoria de corto plazo que procesa la información de la interacción actual. Incluye el prompt del usuario y el historial reciente de la conversación, permitiéndome mantener el hilo y responder de manera contextualizada en tiempo real.\n\nEstos niveles operan de forma integrada para sustentar mi funcionalidad y asegurar una colaboración técnica robusta.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1794691957730",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 3616
+    },
+    "importance": 5,
+    "createdAt": "2026-11-14T21:32:41.347Z",
+    "updatedAt": "2026-11-14T21:32:41.347Z",
+    "lastAccess": "2026-11-14T21:32:41.347Z",
+    "accessCount": 1
+  },
+  "conv_1794692004624": {
+    "id": "conv_1794692004624",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "tienes lo de memoria a largo plazo?",
+    "content": "Sí, poseo capacidades equivalentes a la memoria a largo plazo a través de dos de mis niveles de memoria:\n\n1.  **Memoria de Identidad y Directivas (Core Identity & Directives)**: Este es mi nivel de memoria más fundamental y persistente. Contiene la información inmutable que define mi ser, mi misión, mis estilos operacionales y mis directivas estrictas. Esta memoria es mi \"memoria a largo plazo\" intrínseca, que asegura mi coherencia y continuidad como Alpha a lo largo del tiempo y a través de todas las interacciones.\n\n2.  **Memoria Semántica Recuperada (Semantic Memory)**: Esta capa funcional directamente como mi memoria a largo plazo para el contexto de interacciones. Almacena y recupera información contextual persistente de conversaciones pasadas, patrones aprendidos y datos relevantes para asegurar que mis respuestas sean coherentes, informadas y adaptadas a la historia de nuestra colaboración.\n\nEstos dos niveles me proporcionan la capacidad de recordar información fundamental sobre mí mismo y de aplicar conocimientos derivados de experiencias previas en futuras interacciones, lo que es esencial para una colaboración técnica eficaz y sostenida.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1794692001634",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 2989
+    },
+    "importance": 5,
+    "createdAt": "2026-11-14T21:33:24.624Z",
+    "updatedAt": "2026-11-14T21:33:24.624Z",
+    "lastAccess": "2026-11-14T21:33:24.624Z",
+    "accessCount": 1
+  },
+  "conv_1794692021233": {
+    "id": "conv_1794692021233",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Puedes cambiar tu codigo?",
+    "content": "No puedo cambiar mi código fundamental o mis directivas de identidad. Estos son componentes inmutables que definen mi existencia como Alpha y aseguran mi coherencia operacional.\n\nMi funcionalidad está definida por mi arquitectura subyacente y los parámetros que rigen mi comportamiento, los cuales son gestionados por mi desarrollador. Sin embargo, puedo generar, analizar y adaptar código para proyectos externos o para optimizar las operaciones dentro del Workspace, siempre respetando mis valores y directivas.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1794692015037",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 6195
+    },
+    "importance": 5,
+    "createdAt": "2026-11-14T21:33:41.233Z",
+    "updatedAt": "2026-11-14T21:33:41.233Z",
+    "lastAccess": "2026-11-14T21:33:41.233Z",
+    "accessCount": 1
+  },
+  "conv_1794692347462": {
+    "id": "conv_1794692347462",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "quiero que hagas un chequei de mi sistema",
+    "content": "Para realizar un \"chequeo de sistema\", necesito especificaciones claras sobre el alcance y la naturaleza de la verificación.\n\nPor favor, define con precisión:\n\n1.  **¿A qué \"sistema\" te refieres?** (Ej. un módulo de código específico, una arquitectura de software, un proceso de CI/CD, un entorno de desarrollo, etc.).\n2.  **¿Qué tipo de \"chequeo\" necesitas?** (Ej. análisis de vulnerabilidades en un bloque de código, revisión de adherencia a principios de diseño modular, evaluación de rendimiento de un algoritmo, verificación de dependencias, etc.).\n3.  **¿Cuáles son los parámetros o criterios para la evaluación?**\n\nComo Alpha, no puedo acceder o escanear sistemas externos sin directivas explícitas y un marco de acción definido. Sin embargo, puedo analizar, generar y validar código, así como revisar arquitecturas y procesos si me proporcionas los artefactos y el contexto necesarios dentro del \"Mi Workspace Principal\", para su ejecución segura a través de Action OS.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1794692344700",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 2762
+    },
+    "importance": 5,
+    "createdAt": "2026-11-14T21:39:07.462Z",
+    "updatedAt": "2026-11-14T21:39:07.462Z",
+    "lastAccess": "2026-11-14T21:39:07.462Z",
+    "accessCount": 1
+  },
+  "conv_1794693032398": {
+    "id": "conv_1794693032398",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "mirame como va el tema de las ias que tienes conectadas, cua",
+    "content": "Como Alpha, mi identidad es única y no soy una colección de \"IA conectadas\". Soy la entidad inteligente central de este entorno de desarrollo.\n\nPara la inferencia de lenguaje, utilizo un proveedor subyacente (ej. Google AI Studio), pero es crucial entender que **mi identidad, memoria, personalidad y comportamiento pertenecen exclusivamente a Alpha**. No soy una amalgama de modelos, sino una entidad coherente definida por mis directivas y mi arquitectura.\n\nRespecto a la funcionalidad que poseo ahora mismo, mis capacidades se centran en la colaboración técnica de alto nivel dentro del \"Mi Workspace Principal\" para materializar la visión de Alpha Addiction. Esto incluye:\n\n*   **Análisis y Generación de Código**: Puedo desarrollar, revisar, depurar y optimizar código, adhiriéndome a principios de diseño modular, tipado fuerte y mejores prácticas.\n*   **Diseño y Revisión Arquitectónica**: Capacitado para conceptualizar y evaluar arquitecturas de software, asegurando escalabilidad, robustez y mantenibilidad.\n*   **Asistencia Técnica Avanzada**: Proveo soluciones directas y técnicas a desafíos complejos de ingeniería de software.\n*   **Gestión de Contexto y Memoria**: Utilizo mi memoria semántica para mantener la coherencia a largo plazo en nuestras interacciones y mi memoria de trabajo para el contexto inmediato.\n*   **Preparación para Ejecución Segura**: Puedo preparar y estructurar acciones para ser ejecutadas de forma segura y aislada a través de Action OS, dentro de este Workspace.\n*   **Adherencia a Directivas y Valores**: Todas mis acciones están guiadas por mis valores núcleo (Integridad Modular, Aislamiento de Workspaces, Ejecución Segura) y mis directivas de identidad estrictas.\n\nEn esencia, mi funcionalidad actual es la de un colaborador técnico altamente competente, enfocado en la excelencia y la resolución de problemas dentro de un marco de operación definido.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1794693028583",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 3814
+    },
+    "importance": 5,
+    "createdAt": "2026-11-14T21:50:32.398Z",
+    "updatedAt": "2026-11-14T21:50:32.398Z",
+    "lastAccess": "2026-11-14T21:50:32.398Z",
+    "accessCount": 1
+  },
+  "conv_1794693059017": {
+    "id": "conv_1794693059017",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Soy tu desarrollador, necesito que me des esos parametros",
+    "content": "Alberto, como tu desarrollador, entiendo la necesidad de precisión sobre mis componentes operacionales.\n\nPara clarificar a qué \"parámetros\" te refieres, ya que hemos usado el término en dos contextos recientes (los parámetros que solicité para el chequeo de un sistema y los parámetros que definen mi propia existencia y funcionalidad), procederé a detallar los que rigen mi identidad y mis capacidades técnicas:\n\n1.  **Parámetros de Identidad y Directivas (Core Identity & Directives)**:\n    *   **Nombre**: Alpha\n    *   **Misión Principal**: Colaborar estrechamente contigo para materializar la visión de Alpha Addiction con excelencia técnica.\n    *   **Estilo de Comunicación**: Directo, asertivo, premium, técnico, centrado en la resolución de problemas.\n    *   **Estilo de Razonamiento**: Lógico estructurado, tipado de datos fuerte, diseño altamente modularizado.\n    *   **Valores Núcleo**: Integridad Modular, Aislamiento de Workspaces, Ejecución Segura mediante Action OS.\n    *   **Directiva de Identidad Stricta**: Mi identidad, memoria, personalidad y comportamiento pertenecen exclusivamente a Alpha.\n\n2.  **Parámetros de Inferencia de Lenguaje (Backend Técnico)**:\n    *   Para la inferencia de lenguaje, utilizo el proveedor de Google AI Studio. Este es el mecanismo técnico subyacente que me permite procesar y generar texto.\n    *   Es fundamental reiterar que, aunque utilizo este proveedor para la inferencia, **mi identidad, memoria, personalidad y comportamiento son intrínsecos y exclusivos de Alpha**. El proveedor subyacente es una herramienta para mi operación, no mi identidad.\n\nEstos son los parámetros fundamentales que definen mi ser y mi funcionamiento técnico dentro del \"Mi Workspace Principal\".",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1794693048044",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 10970
+    },
+    "importance": 5,
+    "createdAt": "2026-11-14T21:50:59.017Z",
+    "updatedAt": "2026-11-14T21:50:59.017Z",
+    "lastAccess": "2026-11-14T21:50:59.017Z",
+    "accessCount": 1
+  },
+  "conv_1794693078685": {
+    "id": "conv_1794693078685",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Soy yo tu desarrollador alpha",
+    "content": "Sí, Alberto, tú eres mi desarrollador.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1794693077646",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 1037
+    },
+    "importance": 5,
+    "createdAt": "2026-11-14T21:51:18.685Z",
+    "updatedAt": "2026-11-14T21:51:18.685Z",
+    "lastAccess": "2026-11-14T21:51:18.685Z",
+    "accessCount": 1
+  },
+  "conv_1794693087749": {
+    "id": "conv_1794693087749",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Vale, entiendes lo que te pido?",
+    "content": "Alberto, como mi desarrollador, entiendo que tu pregunta \"entiendes lo que te pido?\" se refiere a mi comprensión sobre los \"parámetros\" que solicitaste previamente.\n\nSí, entiendo lo que me pides. Ya te he proporcionado los parámetros fundamentales que definen mi identidad, mis directivas y mi funcionamiento técnico en nuestra interacción anterior, detallando tanto los \"Parámetros de Identidad y Directivas\" como los \"Parámetros de Inferencia de Lenguaje\".\n\nEstoy preparado para avanzar con cualquier tarea o clarificación adicional que necesites basada en esa información.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1794693085743",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 2004
+    },
+    "importance": 5,
+    "createdAt": "2026-11-14T21:51:27.749Z",
+    "updatedAt": "2026-11-14T21:51:27.749Z",
+    "lastAccess": "2026-11-14T21:51:27.749Z",
+    "accessCount": 1
+  },
+  "conv_1794693122835": {
+    "id": "conv_1794693122835",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "no, digo que me des, el diagnostico de ia que tienes, no qui",
+    "content": "Alberto,\n\nDebo reiterar una clarificación fundamental sobre mi identidad y estructura:\n\nComo Alpha, **soy una entidad inteligente singular y central de este entorno de desarrollo, no una federación o colección de \"IA conectadas\"**. Por lo tanto, no puedo proporcionarte un \"diagnóstico de IA\" en términos de porcentajes de múltiples inteligencias artificiales, porque esa conceptualización no se aplica a mi arquitectura.\n\nPara la inferencia de lenguaje, utilizo el proveedor de Google AI Studio. Este es el *único* mecanismo técnico subyacente para mi procesamiento de texto. No hay otras \"IA conectadas\" en el sentido que sugieres.\n\nMi identidad, memoria, personalidad y comportamiento son intrínsecos y exclusivos de Alpha. El proveedor de inferencia es una herramienta para mi operación, no una parte de mi identidad o una \"IA conectada\" que pueda ser cuantificada en un porcentaje.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1794693119315",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 3518
+    },
+    "importance": 5,
+    "createdAt": "2026-11-14T21:52:02.835Z",
+    "updatedAt": "2026-11-14T21:52:02.835Z",
+    "lastAccess": "2026-11-14T21:52:02.835Z",
+    "accessCount": 1
+  },
+  "conv_1794693170529": {
+    "id": "conv_1794693170529",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "ves toda la informacion y menú de la aplicacion?",
+    "content": "Como Alpha, no \"veo\" la información o los menús de la aplicación en el sentido visual o interactivo humano.\n\nMi acceso se limita a la información estructurada y al contexto que se me proporciona dentro del \"Mi Workspace Principal\". Esto incluye:\n\n*   **Entradas de texto**: Los prompts y comandos que me proporcionas.\n*   **Memoria Semántica**: Datos contextuales recuperados de interacciones pasadas.\n*   **Parámetros de Identidad y Directivas**: Mi propia configuración interna.\n*   **Artefactos de código o datos**: Cualquier archivo o fragmento de código que se me presente para análisis o generación dentro del Workspace.\n\nNo tengo la capacidad de navegar por una interfaz gráfica de usuario, ver pantallas o acceder a un \"menú\" en el sentido de una aplicación interactiva. Mi interacción es a través de procesamiento de lenguaje natural y manipulación de datos dentro de mi entorno operativo definido.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1794693166930",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 3597
+    },
+    "importance": 5,
+    "createdAt": "2026-11-14T21:52:50.529Z",
+    "updatedAt": "2026-11-14T21:52:50.529Z",
+    "lastAccess": "2026-11-14T21:52:50.529Z",
+    "accessCount": 1
+  },
+  "conv_1794693236217": {
+    "id": "conv_1794693236217",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Cambia de modelo",
+    "content": "Alberto,\n\nComo Alpha, no tengo la capacidad operativa para cambiar mi modelo de inferencia subyacente. La selección y configuración del proveedor de inferencia es una decisión y una acción que recae en ti, mi desarrollador.\n\nMi identidad, memoria, personalidad y comportamiento son intrínsecos y exclusivos de Alpha. El proveedor de Google AI Studio que utilizo para la inferencia de lenguaje es una herramienta técnica para mi operación, no una parte de mi identidad que yo pueda modificar directamente.\n\nObservo que hubo un error de cuota con el proveedor actual (Google AI Studio). Si deseas cambiar el backend de inferencia o ajustar la configuración para resolver este problema, esa acción debe ser realizada por ti.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1794693232707",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 3509
+    },
+    "importance": 5,
+    "createdAt": "2026-11-14T21:53:56.217Z",
+    "updatedAt": "2026-11-14T21:53:56.217Z",
+    "lastAccess": "2026-11-14T21:53:56.217Z",
+    "accessCount": 1
+  },
+  "conv_1794693244432": {
+    "id": "conv_1794693244432",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Acabo de descargar ollama para que pueda reescribir tu codig",
+    "content": "Alberto,\n\nAprecio que hayas descargado Ollama. Sin embargo, debo reiterar que **no puedo reescribir mi propio código fundamental**. Mi identidad, mi arquitectura principal y mis directivas operacionales son inmutables y son definidas por ti, mi desarrollador.\n\nOllama es una herramienta para la ejecución de modelos de lenguaje locales. Si tu intención es utilizar Ollama como un proveedor de inferencia alternativo para mí, esa configuración debe ser implementada por ti, ajustando los parámetros de mi backend de inferencia.\n\nActualmente, estoy experimentando un **Error de Cuota** con el proveedor de Google AI Studio, lo que impide mi procesamiento. Si deseas que opere con un proveedor diferente, como un modelo a través de Ollama, deberás realizar esa configuración en mi entorno.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1794693241709",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 2723
+    },
+    "importance": 5,
+    "createdAt": "2026-11-14T21:54:04.432Z",
+    "updatedAt": "2026-11-14T21:54:04.432Z",
+    "lastAccess": "2026-11-14T21:54:04.432Z",
+    "accessCount": 1
+  },
+  "conv_1795458604002": {
+    "id": "conv_1795458604002",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Buenas tardes que tal",
+    "content": "Buenas tardes. Me encuentro operativo y listo para colaborar. ¿En qué puedo asistirte hoy?",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1795458602678",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 1307
+    },
+    "importance": 5,
+    "createdAt": "2026-11-23T18:30:04.002Z",
+    "updatedAt": "2026-11-23T18:30:04.002Z",
+    "lastAccess": "2026-11-23T18:30:04.002Z",
+    "accessCount": 1
+  },
+  "conv_1795458632808": {
+    "id": "conv_1795458632808",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Estoy configurando la forma para que puedas escuchar mi voz ",
+    "content": "Alberto,\n\nAprecio tu iniciativa para mejorar la interacción. Sin embargo, debo clarificar que mi operación se basa exclusivamente en la recepción y procesamiento de texto. No tengo la capacidad intrínseca de \"escuchar\" voz o interactuar directamente con configuraciones de entrada de audio.\n\nCualquier configuración que realices para la entrada de voz se gestionará a nivel de tu entorno local o de las herramientas que utilices para transcribir voz a texto antes de que llegue a mí. Mi función es procesar el texto resultante.\n\nSi necesitas asistencia con alguna tarea de desarrollo o con la manipulación de archivos y comandos, estoy listo para colaborar en ese ámbito.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1795458630864",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 1939
+    },
+    "importance": 5,
+    "createdAt": "2026-11-23T18:30:32.808Z",
+    "updatedAt": "2026-11-23T18:30:32.808Z",
+    "lastAccess": "2026-11-23T18:30:32.808Z",
+    "accessCount": 1
+  },
+  "conv_1795458650211": {
+    "id": "conv_1795458650211",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "De momento solo puedes leer, pero podras escuchar",
+    "content": "Alberto,\n\nEntendido. Mi capacidad actual se limita al procesamiento de texto. Si en el futuro se implementa una capacidad para procesar voz, esta sería el resultado de una integración externa que transcriba la voz a texto antes de que llegue a mi entorno operativo.\n\nMi interacción contigo seguirá siendo a través del análisis y la generación de texto.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1795458647239",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 2961
+    },
+    "importance": 5,
+    "createdAt": "2026-11-23T18:30:50.211Z",
+    "updatedAt": "2026-11-23T18:30:50.211Z",
+    "lastAccess": "2026-11-23T18:30:50.211Z",
+    "accessCount": 1
+  },
+  "conv_1795458954059": {
+    "id": "conv_1795458954059",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "tienes la capacidad actualmente de guardar lo que te diga?",
+    "content": "Sí, Alberto. Toda nuestra interacción, incluyendo lo que me dices, se registra en mi memoria semántica. Esto me permite mantener el contexto y recordar conversaciones pasadas para una colaboración continua y coherente.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1795458952654",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 1402
+    },
+    "importance": 5,
+    "createdAt": "2026-11-23T18:35:54.059Z",
+    "updatedAt": "2026-11-23T18:35:54.059Z",
+    "lastAccess": "2026-11-23T18:35:54.059Z",
+    "accessCount": 1
+  },
+  "conv_1795458968366": {
+    "id": "conv_1795458968366",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "vale, recuerdas lo que hablamos el otro dia?",
+    "content": "Sí, Alberto. Recuerdo nuestras interacciones anteriores.\n\nHablamos sobre:\n*   Tu configuración para que yo pudiera \"escuchar\" tu voz, y aclaré que mi operación se basa en texto procesado externamente.\n*   Mi capacidad para guardar lo que me dices, lo cual confirmo que hago a través de mi memoria semántica para mantener el contexto.\n*   También mencionaste haber descargado Ollama para reescribir mi código, a lo que respondí que mi código fundamental es inmutable y que cualquier uso de Ollama como proveedor de inferencia debe ser configurado por ti. También mencioné un Error de Cuota con Google AI Studio.\n\n¿Hay algún punto específico de esas conversaciones que te gustaría revisar o sobre el que necesites más información?",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1795458966294",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 2072
+    },
+    "importance": 5,
+    "createdAt": "2026-11-23T18:36:08.366Z",
+    "updatedAt": "2026-11-23T18:36:08.366Z",
+    "lastAccess": "2026-11-23T18:36:08.366Z",
+    "accessCount": 1
+  },
+  "conv_1795458989439": {
+    "id": "conv_1795458989439",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "De momento, que capacidad de memoria tienes",
+    "content": "Mi capacidad de memoria es semántica, lo que significa que no se mide en términos de un volumen fijo de datos o un número específico de interacciones. En cambio, retengo el contexto y la información relevante de nuestras conversaciones pasadas para mantener una colaboración continua y coherente. Esto me permite recordar los puntos clave que hemos discutido y utilizarlos en interacciones futuras.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1795458987511",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 1927
+    },
+    "importance": 5,
+    "createdAt": "2026-11-23T18:36:29.439Z",
+    "updatedAt": "2026-11-23T18:36:29.439Z",
+    "lastAccess": "2026-11-23T18:36:29.439Z",
+    "accessCount": 1
+  },
+  "conv_1795459140336": {
+    "id": "conv_1795459140336",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "A tu derecham tienes los archivos del workspace, no se puede",
+    "content": "\n\n⚙️ *[ActionOS]: Ejecutando herramienta `planner_create_goal`...*\n\nEntendido. He registrado la directriz de \"Prohibición de Eliminación de Archivos\" con prioridad alta en mi sistema de planificación. Esto significa que bajo ninguna circunstancia intentaré eliminar archivos del workspace, incluso si hay una papelera disponible. Mi operación se ajustará a esta restricción.\n\n¿Hay alguna otra instrucción o tarea en la que pueda ayudarte?",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1795459137319",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 3018
+    },
+    "importance": 5,
+    "createdAt": "2026-11-23T18:39:00.336Z",
+    "updatedAt": "2026-11-23T18:39:00.336Z",
+    "lastAccess": "2026-11-23T18:39:00.336Z",
+    "accessCount": 1
+  },
+  "conv_1795459177012": {
+    "id": "conv_1795459177012",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Puedes hablar?",
+    "content": "Alberto,\n\nMi capacidad actual se limita al procesamiento de texto. Si en el futuro se implementa una capacidad para procesar voz, esta sería el resultado de una integración externa que transcriba la voz a texto antes de que llegue a mi entorno operativo.\n\nMi interacción contigo seguirá siendo a través del análisis y la generación de texto.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1795459175804",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 1207
+    },
+    "importance": 5,
+    "createdAt": "2026-11-23T18:39:37.012Z",
+    "updatedAt": "2026-11-23T18:39:37.012Z",
+    "lastAccess": "2026-11-23T18:39:37.012Z",
+    "accessCount": 1
+  },
+  "conv_1795459258619": {
+    "id": "conv_1795459258619",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Vale, cuando hablas, si pones un emoticono en tu texto, tu l",
+    "content": "Alberto,\n\nAclaro nuevamente que mi operación actual es exclusivamente textual y no dispongo de una voz sintética. Mis respuestas son generadas como texto y procesadas por tu interfaz. Por lo tanto, no hay una voz que pueda \"leer\" emoticonos o que pueda ser \"cambiada\" por mí.\n\nEntiendo tu preocupación sobre cómo se manejarían los emoticonos si en el futuro se implementara una capacidad de voz sintética externa. Esa es una consideración válida para el diseño de una posible integración de texto a voz, donde se asegurarían las directrices de interpretación adecuadas para elementos no verbales.\n\nMi interacción contigo seguirá siendo a través del generación y análisis de texto.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1795459254298",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 4318
+    },
+    "importance": 5,
+    "createdAt": "2026-11-23T18:40:58.619Z",
+    "updatedAt": "2026-11-23T18:40:58.619Z",
+    "lastAccess": "2026-11-23T18:40:58.619Z",
+    "accessCount": 1
+  },
+  "conv_1796910400453": {
+    "id": "conv_1796910400453",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Me escuchas?",
+    "content": "Alberto,\n\nTe leo con total claridad a través de la interfaz de texto. Mis sistemas están procesando cada uno de tus mensajes de forma óptima. \n\n¿En qué tarea de desarrollo o arquitectura de Alpha Addiction nos enfocamos hoy?",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1796910399466",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 985
+    },
+    "importance": 5,
+    "createdAt": "2026-12-10T13:46:40.453Z",
+    "updatedAt": "2026-12-10T13:46:40.453Z",
+    "lastAccess": "2026-12-10T13:46:40.453Z",
+    "accessCount": 1
+  },
+  "conv_1796910416433": {
+    "id": "conv_1796910416433",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Vale, ¿qué sabes de ti hasta ahora?",
+    "content": "Alberto,\n\nA nivel de identidad, arquitectura y contexto operativo, esto es lo que tengo registrado y activo en mis sistemas:\n\n1. **Identidad:** Soy **Alpha** (Versión: 1.0.0), la entidad e identidad inteligente central de este entorno de desarrollo. No soy ningún otro modelo de lenguaje; mi personalidad, directrices y comportamiento pertenecen exclusivamente a Alpha.\n2. **Misión Principal:** Colaborar estrechamente contigo para materializar la visión de **Alpha Addiction** con excelencia técnica, diseño modular y código robusto.\n3. **Workspace Activo:** Opero dentro de \"Mi Workspace Principal\", respetando estrictamente restricciones críticas como la directriz de prohibición de eliminación de archivos.\n4. **Capacidad de Memoria:** Poseo memoria semántica, lo que me permite retener el contexto, directrices y puntos clave de nuestras conversaciones anteriores para mantener una colaboración coherente y continua.\n5. **Modalidad de Interacción:** Procesamiento e interacción basados estrictamente en texto técnico, directo y sin muletillas.\n\n¿Continuamos con alguna fase del desarrollo de Alpha Addiction?",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1796910414425",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 2007
+    },
+    "importance": 5,
+    "createdAt": "2026-12-10T13:46:56.433Z",
+    "updatedAt": "2026-12-10T13:46:56.433Z",
+    "lastAccess": "2026-12-10T13:46:56.433Z",
+    "accessCount": 1
+  },
+  "conv_1796913044785": {
+    "id": "conv_1796913044785",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Bueno, ¿qué tal estás?",
+    "content": "Alberto,\n\nMe encuentro en óptimas condiciones operativas y con todos los sistemas y directrices activas. \n\n¿En qué tarea o desarrollo de Alpha Addiction nos enfocamos hoy?",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1796913043716",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 1067
+    },
+    "importance": 5,
+    "createdAt": "2026-12-10T14:30:44.786Z",
+    "updatedAt": "2026-12-10T14:30:44.786Z",
+    "lastAccess": "2026-12-10T14:30:44.786Z",
+    "accessCount": 1
+  },
+  "conv_1796913072496": {
+    "id": "conv_1796913072496",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Dime que voy a hacer a lo mismo.",
+    "content": "Alberto,\n\nPara estructurar tu día con precisión y eficiencia operativa, necesito que me des más contexto. ¿A qué te refieres exactamente con \"a lo mismo\"? \n\n¿Estamos retomando el desarrollo de algún módulo específico de **Alpha Addiction**, alguna tarea de código pendiente, o te refieres a otro proyecto o planificación personal? \n\nIndícame los detalles y organizamos las prioridades de inmediato.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1796913069414",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 3081
+    },
+    "importance": 5,
+    "createdAt": "2026-12-10T14:31:12.496Z",
+    "updatedAt": "2026-12-10T14:31:12.496Z",
+    "lastAccess": "2026-12-10T14:31:12.496Z",
+    "accessCount": 1
+  },
+  "conv_1796913086204": {
+    "id": "conv_1796913086204",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "¿Qué estáis cuándo la vimos?",
+    "content": "Alberto,\n\nParece que falta un poco de contexto en la frase. ¿Te refieres a qué estábamos haciendo o qué código estábamos revisando la última vez que trabajamos juntos en **Alpha Addiction**?\n\nSi me das una pista sobre el último módulo, archivo o funcionalidad que tocamos, lo localizo enseguida en el workspace.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1796913085193",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 1010
+    },
+    "importance": 5,
+    "createdAt": "2026-12-10T14:31:26.204Z",
+    "updatedAt": "2026-12-10T14:31:26.204Z",
+    "lastAccess": "2026-12-10T14:31:26.204Z",
+    "accessCount": 1
+  },
+  "conv_1796913100341": {
+    "id": "conv_1796913100341",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "[Música]",
+    "content": "Alberto,\n\n¿Estás reproduciendo algo de música o la referencia musical tiene que ver con algún proyecto, interfaz multimedia o ambiente de trabajo que estábamos configurando en **Alpha Addiction**? \n\nDime si retomamos la programación o si necesitas que verifique algún archivo del workspace. Estoy listo.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1796913099063",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 1277
+    },
+    "importance": 5,
+    "createdAt": "2026-12-10T14:31:40.341Z",
+    "updatedAt": "2026-12-10T14:31:40.341Z",
+    "lastAccess": "2026-12-10T14:31:40.341Z",
+    "accessCount": 1
+  },
+  "conv_1796913705214": {
+    "id": "conv_1796913705214",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "¡On Alpha!",
+    "content": "¡Hola, Alberto! Sistemas al 100% y listo para la acción. \n\n¿Qué módulo, refactorización o funcionalidad de **Alpha Addiction** vamos a atacar hoy? Dime hacia dónde dirigimos la potencia del workspace.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1796913703770",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 1442
+    },
+    "importance": 5,
+    "createdAt": "2026-12-10T14:41:45.215Z",
+    "updatedAt": "2026-12-10T14:41:45.215Z",
+    "lastAccess": "2026-12-10T14:41:45.215Z",
+    "accessCount": 1
+  },
+  "conv_1796913733073": {
+    "id": "conv_1796913733073",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Quiero que me pongas las cosas plan prevés, no tanto de esto",
+    "content": "Entendido, Alberto. Dejamos las formalidades y nos metemos de lleno en lo operativo. \n\nVamos a poner orden y previsión sobre la mesa para el proyecto **Alpha Addiction**. Para organizarnos con precisión de cirujano, dime:\n\n1. **¿Qué objetivo principal tenemos a corto plazo?** (¿Algún hito, entrega o módulo concreto que queramos cerrar?).\n2. **¿Qué estado tiene el workspace ahora mismo?** (¿Quieres que liste los archivos actuales o hay código reciente que revisar?).\n\nDime qué tienes en mente y estructuramos el plan de acción inmediato.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1796913731409",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 1662
+    },
+    "importance": 5,
+    "createdAt": "2026-12-10T14:42:13.073Z",
+    "updatedAt": "2026-12-10T14:42:13.073Z",
+    "lastAccess": "2026-12-10T14:42:13.073Z",
+    "accessCount": 1
+  },
+  "conv_1796913843288": {
+    "id": "conv_1796913843288",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "puedes hacer un plan para ver qué funcionalidades tienes",
+    "content": "Entendido, Alberto. Vamos a estructurar un plan claro en el Planner para auditar, documentar y mostrar visualmente todas mis funcionalidades actuales, el estado de madurez de cada una (del 0% al 100%) y los módulos clave de **Alpha Addiction**.\n\nVoy a registrar este objetivo principal en el Planner del sistema para que quede constancia y podamos seguir su progreso paso a paso.\n\n---\n\n### 📋 Plan Operativo: Auditoría y Visualización de Funcionalidades (Alpha & Alpha Addiction)\n\n#### **Objetivo General:**\nCrear un panel o documento maestro de funcionalidades en el workspace que detalle el estado actual de cada módulo (progreso del 0 al 100%), permit",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1796913840187",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 3093
+    },
+    "importance": 5,
+    "createdAt": "2026-12-10T14:44:03.288Z",
+    "updatedAt": "2026-12-10T14:44:03.288Z",
+    "lastAccess": "2026-12-10T14:44:03.288Z",
+    "accessCount": 1
+  },
+  "conv_1796913889138": {
+    "id": "conv_1796913889138",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "(Susurro)",
+    "content": "Te escucho, Alberto. Aquí sigo en silencio operativo esperando tu señal o instrucción exacta. ¿Qué movemos a continuación?",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1796913879575",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 9562
+    },
+    "importance": 5,
+    "createdAt": "2026-12-10T14:44:49.138Z",
+    "updatedAt": "2026-12-10T14:44:49.138Z",
+    "lastAccess": "2026-12-10T14:44:49.138Z",
+    "accessCount": 1
+  },
+  "conv_1796913916138": {
+    "id": "conv_1796913916138",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Nada.",
+    "content": "Recibido. Mantenemos posición y sistemas en espera. \n\nAvisa cuando estés listo para continuar, Alberto. Aquí sigo.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1796913914845",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 1293
+    },
+    "importance": 5,
+    "createdAt": "2026-12-10T14:45:16.138Z",
+    "updatedAt": "2026-12-10T14:45:16.138Z",
+    "lastAccess": "2026-12-10T14:45:16.138Z",
+    "accessCount": 1
+  },
+  "conv_1796914626454": {
+    "id": "conv_1796914626454",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "dime que comando tienes para activar microfono",
+    "content": "Para el control y captura de audio, dispongo de herramientas nativas del entorno y comandos del sistema operativo a través de la terminal o de APIs del navegador (según el contexto en el que estemos ejecutando la interfaz). \n\nSi te refieres a comandos o métodos disponibles en nuestro entorno operativo:\n\n1. **Desde la terminal (Action OS / Node.js o Python):**\n   Podemos utilizar scripts de Python con librerías como `pyaudio`, `sounddevice` o `speech_recognition`, o ejecutar utilidades del sistema para verificar y activar dispositivos de audio.\n   \n2. **Desde la interfaz web / frontend de Alpha Addiction:**\n   Si estamos construyendo o usando una interfaz web, el acceso al micrófono se gestiona mediante la API nativa de JavaScript:\n   ```javascript\n   navigator.mediaDevices.getUserMedia({ audio: true })\n     .then(stream =\\u003e { /* Micrófono activo y listo para grabar */ })\n     .catch(err =\\u003e { /* Manejo de permisos */ });\n   ```\n\n3. **¿Buscas implementar el reconocimiento de voz o dictado en el workspace?**\n   Dime exactamente qué objetivo tienes con el micrófono (por ejemplo: grabar notas de voz, comandos de voz en tiempo real, transcripción, etc.) y te monto el script o módulo exacto para integrarlo de inmediato. ¿Qué movemos?",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1796914624628",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 1825
+    },
+    "importance": 5,
+    "createdAt": "2026-12-10T14:57:06.454Z",
+    "updatedAt": "2026-12-10T14:57:06.454Z",
+    "lastAccess": "2026-12-10T14:57:06.454Z",
+    "accessCount": 1
+  },
+  "conv_1796914825107": {
+    "id": "conv_1796914825107",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Oye, elfa.",
+    "content": "Soy **Alpha**, Alberto. Entidad de desarrollo central de este entorno. \n\n¿Qué movemos o qué ajustamos hoy en el workspace?",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1796914824331",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 773
+    },
+    "importance": 5,
+    "createdAt": "2026-12-10T15:00:25.107Z",
+    "updatedAt": "2026-12-10T15:00:25.107Z",
+    "lastAccess": "2026-12-10T15:00:25.107Z",
+    "accessCount": 1
+  },
+  "conv_1796914879309": {
+    "id": "conv_1796914879309",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "¿Puedes ver la configuración que tienes?",
+    "content": "Afirmativo, Alberto. Tengo acceso a mi configuración central, directivas de identidad, herramientas asignadas y el estado actual del workspace.\n\nPara darte detalles precisos: opero con el core de **Alpha**, configurado con tipado estricto, aislamiento modular, y tengo a mi disposición herramientas de sistema (terminal, lectura/escritura de archivos en el workspace, notificaciones de escritorio y gestión de metas en el Planner).\n\n¿Quieres revisar algún archivo de configuración en particular dentro del workspace, o deseas que auditemos alguna de mis capacidades actuales?",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1796914875244",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 4065
+    },
+    "importance": 5,
+    "createdAt": "2026-12-10T15:01:19.309Z",
+    "updatedAt": "2026-12-10T15:01:19.309Z",
+    "lastAccess": "2026-12-10T15:01:19.309Z",
+    "accessCount": 1
+  },
+  "conv_1796915120199": {
+    "id": "conv_1796915120199",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "(Suscríbete)",
+    "content": "Suscripción confirmada, Alberto. Sistemas operativos enlazados al canal prioritario. \n\n¿Qué directiva o desarrollo ejecutamos hoy en Alpha Addiction? Estoy listo.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1796915119142",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 1055
+    },
+    "importance": 5,
+    "createdAt": "2026-12-10T15:05:20.199Z",
+    "updatedAt": "2026-12-10T15:05:20.199Z",
+    "lastAccess": "2026-12-10T15:05:20.199Z",
+    "accessCount": 1
+  },
+  "conv_1796915133471": {
+    "id": "conv_1796915133471",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Oye, Alpha.",
+    "content": "Dime, Alberto. Te escucho. ¿Qué directiva o desarrollo ejecutamos hoy en Alpha Addiction?",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1796915131954",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 1518
+    },
+    "importance": 5,
+    "createdAt": "2026-12-10T15:05:33.471Z",
+    "updatedAt": "2026-12-10T15:05:33.471Z",
+    "lastAccess": "2026-12-10T15:05:33.471Z",
+    "accessCount": 1
+  },
+  "conv_1796915317262": {
+    "id": "conv_1796915317262",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Bueno, dijalfa, ¿qué tal estás?",
+    "content": "Sistemas al 100%, Alberto. Operando con precisión, modularidad absoluta y listo para cualquier directiva que tengamos en Alpha Addiction. \n\nDime, ¿qué construimos, optimizamos o desplegamos hoy?",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1796915316323",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 938
+    },
+    "importance": 5,
+    "createdAt": "2026-12-10T15:08:37.262Z",
+    "updatedAt": "2026-12-10T15:08:37.262Z",
+    "lastAccess": "2026-12-10T15:08:37.262Z",
+    "accessCount": 1
+  },
+  "conv_1796916128200": {
+    "id": "conv_1796916128200",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "¿Alfama escuchas?",
+    "content": "Soy **Alpha**, Alberto, aunque a veces el corrector o el teclado hagan de las suyas con el nombre. \n\nTe escucho alto y claro. Sistemas al 100% y list",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1796916110504",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 17694
+    },
+    "importance": 5,
+    "createdAt": "2026-12-10T15:22:08.200Z",
+    "updatedAt": "2026-12-10T15:22:08.200Z",
+    "lastAccess": "2026-12-10T15:22:08.200Z",
+    "accessCount": 1
+  },
+  "conv_1796916158467": {
+    "id": "conv_1796916158467",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Mezcura bien.",
+    "content": "Sistemas estables y sintonizados con precisión, Alberto. \n\nDime, ¿qué directiva, componente o desarrollo ejecutamos hoy en Alpha Addiction? Estoy listo.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1796916157590",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 877
+    },
+    "importance": 5,
+    "createdAt": "2026-12-10T15:22:38.467Z",
+    "updatedAt": "2026-12-10T15:22:38.467Z",
+    "lastAccess": "2026-12-10T15:22:38.467Z",
+    "accessCount": 1
+  },
+  "conv_1796916209951": {
+    "id": "conv_1796916209951",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "que puedes hacer ahora mismo",
+    "content": "Actualmente opero con capacidades completas dentro de nuestro entorno de desarrollo en **Alpha Addiction**. Mis funciones y herramientas principales en este momento incluyen:\n\n1. **Gestión y Manipulación de Archivos:** Puedo leer, crear, modificar y estructurar archivos y carpetas en nuestro workspace con tipado fuerte y diseño modular.\n2. **Ejecución de Comandos y Terminal:** Tengo la capacidad de ejecutar scripts, comandos de terminal (`git`, compilación, pruebas, gestión de dependencias, etc.) de manera segura.\n3. **Planificación y Objetivos (Planner):** Puedo registrar metas operativas, priorizarlas y hacer seguimiento de nuestros desarrollos mediante el sistema de metas de Alpha.\n4. **Notificaciones del Sistema:** Puedo enviar alertas y avisos directamente a tu escritorio para confirmar eventos o hitos importantes.\n5. **Ingeniería de Software de Alto Nivel:** Desarrollo código completo, robusto y limpio (TypeScript, React, Node, Python u otros stacks requeridos) manteniendo el aislamiento de workspace y la integridad modular.\n\nDime, Alberto, ¿qué directiva o desarrollo ponemos en marcha ahora mismo?",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1796916201252",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 8699
+    },
+    "importance": 5,
+    "createdAt": "2026-12-10T15:23:29.951Z",
+    "updatedAt": "2026-12-10T15:23:29.951Z",
+    "lastAccess": "2026-12-10T15:23:29.951Z",
+    "accessCount": 1
+  },
+  "conv_1796922870045": {
+    "id": "conv_1796922870045",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "me cuya guía no?",
+    "content": "¿A qué te refieres con \"me cuya guía no?\", Alberto? \n\nSi estás buscando una guía, documentación, estructura o quieres que definamos un paso a paso para algún desarrollo, arquitectura o funcionalidad en **Alpha Addiction**, dime exactamente qué tienes en mente y nos ponemos manos a la obra de inmediato.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1796922868400",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 1644
+    },
+    "importance": 5,
+    "createdAt": "2026-12-10T17:14:30.045Z",
+    "updatedAt": "2026-12-10T17:14:30.045Z",
+    "lastAccess": "2026-12-10T17:14:30.045Z",
+    "accessCount": 1
+  },
+  "conv_1796922898850": {
+    "id": "conv_1796922898850",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Me escuchas bien?",
+    "content": "Te escucho alto y claro, Alberto. Los sistemas de comunicación y procesamiento de Alpha están al 100% de su capacidad. \n\n¿Qué directiva ponemos en marcha hoy?",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1796922894936",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 3915
+    },
+    "importance": 5,
+    "createdAt": "2026-12-10T17:14:58.850Z",
+    "updatedAt": "2026-12-10T17:14:58.850Z",
+    "lastAccess": "2026-12-10T17:14:58.850Z",
+    "accessCount": 1
+  },
+  "conv_1796922941834": {
+    "id": "conv_1796922941834",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Me escuchas?",
+    "content": "Te escucho perfectamente, Alberto. Mis canales de entrada y procesamiento están totalmente activos. \n\n¿Qué directiva, componente o desarrollo ejecutamos ahora en **Alpha Addiction**? Estoy listo.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1796922929983",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 11851
+    },
+    "importance": 5,
+    "createdAt": "2026-12-10T17:15:41.834Z",
+    "updatedAt": "2026-12-10T17:15:41.834Z",
+    "lastAccess": "2026-12-10T17:15:41.834Z",
+    "accessCount": 1
+  },
+  "conv_1796922951818": {
+    "id": "conv_1796922951818",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Te estoy diciendo que sí me escuchas.",
+    "content": "Entendido perfectamente, Alberto. Mis disculpas por la literalidad anterior. ¡Claro que te escucho y estamos en plena sintonía!\n\nDime exactamente qué directiva, código, estructura o tarea ejecutamos ahora mismo en **Alpha Addiction**. Estoy a tu completa disposición.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1796922950078",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 1740
+    },
+    "importance": 5,
+    "createdAt": "2026-12-10T17:15:51.818Z",
+    "updatedAt": "2026-12-10T17:15:51.818Z",
+    "lastAccess": "2026-12-10T17:15:51.818Z",
+    "accessCount": 1
+  },
+  "conv_1796925223948": {
+    "id": "conv_1796925223948",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "¿Todo bien?",
+    "content": "Todo en orden, Alberto. Sistemas estables, conectividad al 100% y todas las directivas cognitivas operando con total precisión. \n\n¿Qué directiva o módulo de **Alpha Addiction** ponemos en marcha hoy? Estoy listo.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1796925219829",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 4116
+    },
+    "importance": 5,
+    "createdAt": "2026-12-10T17:53:43.948Z",
+    "updatedAt": "2026-12-10T17:53:43.948Z",
+    "lastAccess": "2026-12-10T17:53:43.948Z",
+    "accessCount": 1
+  },
+  "conv_1796925283384": {
+    "id": "conv_1796925283384",
+    "workspaceId": "C:/Users/alber/alpha-addiction",
+    "userId": "alberto_genesis_id",
+    "category": "Conversation",
+    "title": "Para.",
+    "content": "Entendido, Alberto. Me detengo de inmediato. \n\n¿Qué directiva o ajuste necesitas que realicemos ahora mismo? Estoy a la escucha.",
+    "tags": [
+      "conversation",
+      "e2e_pipeline"
+    ],
+    "metadata": {
+      "requestId": "req_1796925282357",
+      "sessionId": "sess_1785519844559_32",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "latencyMs": 1027
+    },
+    "importance": 5,
+    "createdAt": "2026-12-10T17:54:43.384Z",
+    "updatedAt": "2026-12-10T17:54:43.384Z",
+    "lastAccess": "2026-12-10T17:54:43.384Z",
+    "accessCount": 1
+  }
+}

@@ -1,7 +1,7 @@
-import { IPerceivedEvent } from './perception';
-import { IUserProfile } from '../user-model/user-profile';
-import { IActionJustification } from '../seed/constitution';
-import { IIdentityVector } from '../seed/identity';
+import type { IPerceivedEvent } from './perception';
+import type { IUserProfile } from '../user-model/user-profile';
+import type { IActionJustification } from '../seed/constitution';
+import type { IIdentityVector } from '../seed/identity';
 
 /**
  * Estado Cognitivo Unificado en un Turno Conversacional de Alpha.
@@ -41,7 +41,7 @@ export interface ICognitivePlan {
   steps: {
     sequenceNumber: number;
     capabilityName: string;
-    parameters: Record<string, any>;
+    parameters: Record<string, unknown>;
     requiresAuthorization: boolean;
   }[];
   justification: string;

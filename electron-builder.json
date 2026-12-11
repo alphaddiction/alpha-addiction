@@ -1,0 +1,22 @@
+{
+  "appId": "com.alpha.desktop",
+  "productName": "Alpha",
+  "directories": {
+    "output": "dist",
+    "buildResources": "build"
+  },
+  "files": [
+    "apps/desktop/**/*",
+    "core/**/*",
+    "shared/**/*",
+    "backend/**/*",
+    "prisma/**/*",
+    ".next/**/*",
+    "public/**/*",
+    "package.json",
+    "node_modules/**/*"
+  ],
+  "win": {
+    "target": ["dir"]
+  }
+}

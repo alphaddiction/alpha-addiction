@@ -121,4 +121,26 @@ export class DbMemoryManager {
       throw new Error(err.message || 'No se pudo guardar el mensaje en el historial.');
     }
   }
+
+  /**
+   * Elimina de base de datos los mensajes más antiguos de un límite de meses dado.
+   */
+  async pruneConversationalHistory(monthsThreshold = 3): Promise<number> {
+    try {
+      const thresholdDate = new Date();
+      thresholdDate.setMonth(thresholdDate.getMonth() - monthsThreshold);
+
+      const result = await db.aiMessage.deleteMany({
+        where: {
+          createdAt: {
+            lt: thresholdDate
+          }
+        }
+      });
+      return result.count;
+    } catch (err) {
+      console.error('❌ DbMemoryManager.pruneConversationalHistory failed:', err);
+      return 0;
+    }
+  }
 }

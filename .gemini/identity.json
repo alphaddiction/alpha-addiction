@@ -1,0 +1,59 @@
+{
+  "users": {
+    "alberto_genesis_id": {
+      "userId": "alberto_genesis_id",
+      "username": "Alberto",
+      "preferences": {
+        "theme": "glassmorphic",
+        "language": "es"
+      },
+      "createdAt": "2026-07-31T17:25:48.668Z",
+      "updatedAt": "2026-07-31T17:25:48.675Z"
+    }
+  },
+  "devices": {
+    "pc_desktop_alberto": {
+      "deviceId": "pc_desktop_alberto",
+      "deviceName": "Alberto Desktop",
+      "platform": "windows",
+      "version": "1.0.0",
+      "trusted": true,
+      "lastConnection": "2026-07-31T17:44:04.557Z"
+    }
+  },
+  "sessions": {
+    "sess_1785518748687_902": {
+      "sessionId": "sess_1785518748687_902",
+      "userId": "alberto_genesis_id",
+      "deviceId": "pc_desktop_alberto",
+      "createdAt": "2026-07-31T17:25:48.686Z",
+      "lastActivity": "2026-07-31T17:25:48.694Z",
+      "expiresAt": "2026-08-30T17:25:48.686Z",
+      "status": "Closed",
+      "clientType": "Desktop",
+      "version": "1.0.0"
+    },
+    "sess_1785518748697_991": {
+      "sessionId": "sess_1785518748697_991",
+      "userId": "alberto_genesis_id",
+      "deviceId": "pc_desktop_alberto",
+      "createdAt": "2026-07-31T17:25:48.697Z",
+      "lastActivity": "2026-07-31T17:25:48.697Z",
+      "expiresAt": "2026-07-31T17:25:48.797Z",
+      "status": "Expired",
+      "clientType": "Desktop",
+      "version": "1.0.0"
+    },
+    "sess_1785519844559_32": {
+      "sessionId": "sess_1785519844559_32",
+      "userId": "alberto_genesis_id",
+      "deviceId": "pc_desktop_alberto",
+      "createdAt": "2026-07-31T17:44:04.559Z",
+      "lastActivity": "2026-07-31T17:44:04.559Z",
+      "expiresAt": "2026-08-30T17:44:04.559Z",
+      "status": "Active",
+      "clientType": "Desktop",
+      "version": "1.0.0"
+    }
+  }
+}

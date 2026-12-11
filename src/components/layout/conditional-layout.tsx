@@ -8,11 +8,11 @@ import AnnouncementBar from './announcement-bar';
 
 export default function ConditionalLayout({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
-  const isAdmin = pathname?.startsWith('/admin');
+  const isAdmin = pathname?.startsWith('/admin') || pathname?.startsWith('/alpha') || pathname === '/alpha';
   const [barHeight, setBarHeight] = useState(0);
 
   if (isAdmin) {
-    // Si estamos en la sección del panel de administración (/admin),
+    // Si estamos en la sección del panel de administración (/admin) o en la app de escritorio independiente (/alpha),
     // no renderizamos la cabecera ni el pie de página públicos del e-commerce.
     return <main className="min-h-screen flex flex-col">{children}</main>;
   }

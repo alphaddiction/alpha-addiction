@@ -64,4 +64,11 @@ export class MemoryEngine {
     // Reservado para v5 (hechos permanentes recordados del usuario a largo plazo)
     return [];
   }
+
+  /**
+   * Poda el historial de mensajes antiguos en base de datos.
+   */
+  async pruneHistory(months = 3): Promise<number> {
+    return await this.dbMemory.pruneConversationalHistory(months);
+  }
 }

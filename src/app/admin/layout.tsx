@@ -8,10 +8,11 @@ import Header from '@/components/admin/header';
 export default function AdminLayout({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
   const isLoginPage = pathname === '/admin/login';
+  const isAiPage = pathname === '/admin/ai';
 
-  // Si estamos en la página de login, evitamos mostrar el Sidebar y el Header de administración.
-  if (isLoginPage) {
-    return <div className="min-h-screen bg-[#0a0a0a] w-full">{children}</div>;
+  // Si estamos en la página de login o en el asistente de IA, evitamos mostrar el Sidebar y el Header de administración.
+  if (isLoginPage || isAiPage) {
+    return <div className="h-screen min-h-screen max-h-screen bg-[#05050a] w-full overflow-hidden">{children}</div>;
   }
 
   return (

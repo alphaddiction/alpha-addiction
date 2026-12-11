@@ -129,6 +129,13 @@ export class AlphaCore {
       // 2. Motor de Memoria (Cargar historial)
       let history: any[] = [];
       if (config.memoryEnabled) {
+        // Poda de memoria conversacional (Mantener sólo últimos 3 meses)
+        try {
+          await this.memory.pruneHistory(3);
+        } catch (pruneErr) {
+          console.warn('⚠️ [AlphaCore] Error al podar historial de conversación:', pruneErr);
+        }
+
         const storedMessages = await this.memory.loadConversationalHistory(conversationId);
         history = storedMessages.map((m) => ({
           role: m.role,

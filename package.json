@@ -2,9 +2,11 @@
   "name": "alpha-addiction",
   "version": "0.1.0",
   "private": true,
+  "main": "apps/desktop/main.js",
   "scripts": {
-    "dev": "next dev",
-    "build": "prisma generate && next build",
+    "dev": "next dev --webpack",
+    "desktop": "electron apps/desktop/main.js",
+    "build": "prisma generate && next build --webpack",
     "start": "next start",
     "lint": "eslint",
     "backup:db": "npx tsx scripts/backup-neon.ts",
@@ -35,6 +37,7 @@
     "eslint-config-next": "16.1.6",
     "prisma": "^6.19.3",
     "tailwindcss": "^4",
+    "ts-node": "^10.9.2",
     "typescript": "^5"
   }
 }
